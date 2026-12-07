@@ -1,0 +1,5 @@
+.git
+.github
+*.zip
+*.tar.gz
+*.sql.gz
