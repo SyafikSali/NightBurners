@@ -1,0 +1,8 @@
+# Deny direct browser/HTTP access to all files in storage/
+Order Allow,Deny
+Deny from all
+
+# Apache 2.4+ syntax fallback
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
